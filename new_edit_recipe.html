@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Theresa's Kitchen</title>
+    <link rel="stylesheet" href="kitchen.css"
+</head>
+<body>
+
+<div id = "header">
+    <h1>Theresa's Kitchen</h1>
+</div>
+<nav class = "navbar">
+    <ul>
+        <li><a href = "index.html">Lunch/Dinner</a></li>
+        <li><a href = "breakfast.html">Breakfast</a></li>
+        <li><a href = "dessert.html">Dessert</a></li>
+        <li><a href = "snacks.html">Snacks</a></li>
+    </ul>
+</nav>
+
+<div id="topRow">
+    <input type="text" placeholder="Recipe Title">
+    <select required>
+        <option>--Select--</option>
+        <option>Lunch/Dinner</option>
+        <option>Breakfast</option>
+        <option>Dessert</option>
+        <option>Snacks</option>
+    </select>
+    <br>
+    <input type="number" placeholder="Number of servings">
+</div>
+
+<div id="leftColumn">
+    <input type="text" placeholder="Instructions">
+</div>
+
+<div id="rightColumn">
+    <!--File input accepts image files (.jpg, .png, .webp)-->
+    <input type="file" accept="image/*" onchange="loadFile(event)" id="recipeImageInput">
+    <img alt="Recipe image not loading" height=100px width=auto id="recipeImage">
+    <script>
+        var loadFile = function(event){
+            var image = document.getElementById("recipeImage");
+            image.src = URL.createObjectURL(event.target.files[0])
+        }
+    </script>
+    <input type="text" placeholder="Ingredients">
+
+</div>
+
+
+
+
+</body>

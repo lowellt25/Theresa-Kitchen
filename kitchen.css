@@ -127,3 +127,21 @@ button:hover{
 #addButton{
     margin-right: 50px;
 }
+
+#leftColumn{
+    height: 100%;
+    width: 50%;
+    float: left;
+    overflow-y: scroll;
+}
+
+#rightColumn{
+    height:100%;
+    width: 50%;
+    float: right;
+    overflow-y: scroll;
+}
+
+#topRow{
+    margin-bottom: 25px;
+}
